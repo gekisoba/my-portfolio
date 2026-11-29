@@ -113,6 +113,25 @@
   ],
   "notices": [
     {
+      "id": "clicker-2026-12-group-cross-holding",
+      "title": {
+        "ja": "持ち合いのときのグループのルールを決めました",
+        "en": "Group rule for cross-holdings",
+        "ko": "상호 보유 시의 그룹 규칙을 정했습니다"
+      },
+      "message": {
+        "ja": "お互いの会社の株を過半数ずつ持ち合ったときは、時価総額の大きい会社が親になります。グループの審査は毎週月曜の朝なので、持ち合ったまま時価総額で上回れば、次の審査で親子が入れ替わります。このルールでの最初の審査は12月7日（月）の朝です。",
+        "en": "When two companies each hold a majority of the other's shares, the one with the larger market cap becomes the parent. Groups are reviewed every Monday morning, so if you overtake it in market cap while keeping your majority, parent and subsidiary switch at the next review. The first review under this rule is the morning of Monday, December 7.",
+        "ko": "두 회사가 서로의 주식을 과반수씩 보유한 경우, 시가총액이 큰 회사가 모회사가 됩니다. 그룹 심사는 매주 월요일 아침이므로, 과반수를 유지한 채 시가총액에서 앞서면 다음 심사에서 모회사와 자회사가 바뀝니다. 이 규칙의 첫 심사는 12월 7일(월) 아침입니다."
+      },
+      "bundleIds": [
+        "com.blogspot.gekisoba.ClickerTest",
+        "com.gekisoba.clickercompany"
+      ],
+      "from": "2026-11-30",
+      "until": "2026-12-07"
+    },
+    {
       "id": "clicker-2026-10-ticker-markets",
       "title": {
         "ja": "電光掲示板と市場区分ができました",
