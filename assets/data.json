@@ -26,6 +26,7 @@
       "repo": "https://github.com/gekisoba/ippai-log",
       "repoPublic": false,
       "lp": "apps/ippai-log/",
+      "android": null,
       "category": "ツール",
       "platforms": [
         "iOS"
@@ -52,6 +53,7 @@
       "repo": null,
       "repoPublic": false,
       "lp": "/apps/sweets/",
+      "android": null,
       "category": "ゲーム",
       "platforms": [
         "iOS"
@@ -80,6 +82,7 @@
       "repo": null,
       "repoPublic": false,
       "lp": "/apps/roadbook/",
+      "android": null,
       "category": "ツール",
       "platforms": [
         "iOS"
@@ -87,8 +90,8 @@
       "price": "無料",
       "released": "2026-10",
       "updated": "2026-11-08",
-      "rating": 0,
-      "ratingCount": 0
+      "rating": 5,
+      "ratingCount": 1
     },
     {
       "id": 6811329701,
@@ -106,6 +109,7 @@
       "repo": null,
       "repoPublic": false,
       "lp": "/apps/subarashii-ana/",
+      "android": "https://play.google.com/store/apps/details?id=com.gekisoba.subarashiiana",
       "category": "ゲーム",
       "platforms": [
         "iOS",
@@ -113,10 +117,9 @@
       ],
       "price": "無料",
       "released": "2026-09",
-      "updated": "2026-11-18",
-      "rating": 4.72,
-      "ratingCount": 82,
-      "android": "https://play.google.com/store/apps/details?id=com.gekisoba.subarashiiana"
+      "updated": "2026-11-29",
+      "rating": 4.73,
+      "ratingCount": 100
     },
     {
       "id": 6806528986,
@@ -135,6 +138,7 @@
       "repo": null,
       "repoPublic": false,
       "lp": "apps/ashiato/",
+      "android": null,
       "category": "ツール",
       "platforms": [
         "iOS"
@@ -161,6 +165,7 @@
       "repo": null,
       "repoPublic": false,
       "lp": null,
+      "android": null,
       "category": "ゲーム",
       "platforms": [
         "iOS"
@@ -187,6 +192,7 @@
       "repo": "https://github.com/gekisoba/ConspiracyClicker",
       "repoPublic": false,
       "lp": "apps/conspiracy/",
+      "android": null,
       "category": "ゲーム",
       "platforms": [
         "iOS"
@@ -214,6 +220,7 @@
       "repo": "https://github.com/gekisoba/AIScope",
       "repoPublic": false,
       "lp": null,
+      "android": null,
       "category": "実験・学習",
       "platforms": [
         "iOS"
@@ -242,6 +249,7 @@
       "repo": "https://github.com/gekisoba/AppRadar",
       "repoPublic": false,
       "lp": "apps/apprank/",
+      "android": null,
       "category": "ツール",
       "platforms": [
         "iOS",
@@ -249,7 +257,7 @@
       ],
       "price": "無料（App内課金あり）",
       "released": "2026-05",
-      "updated": "2026-10-05",
+      "updated": "2026-11-27",
       "rating": 4.33,
       "ratingCount": 3
     },
@@ -269,6 +277,7 @@
       "repo": "https://github.com/gekisoba/UFOClicker",
       "repoPublic": false,
       "lp": "apps/ufo/",
+      "android": "https://play.google.com/store/apps/details?id=com.gekisoba.ufoclicker",
       "category": "ゲーム",
       "platforms": [
         "iOS",
@@ -276,10 +285,9 @@
       ],
       "price": "無料",
       "released": "2026-04",
-      "updated": "2026-11-07",
-      "rating": 4.27,
-      "ratingCount": 75,
-      "android": "https://play.google.com/store/apps/details?id=com.gekisoba.ufoclicker"
+      "updated": "2026-11-25",
+      "rating": 4.26,
+      "ratingCount": 77
     },
     {
       "id": 6757972770,
@@ -297,6 +305,7 @@
       "repo": "https://github.com/gekisoba/CoinPusher",
       "repoPublic": false,
       "lp": null,
+      "android": null,
       "category": "ゲーム",
       "platforms": [
         "iOS"
@@ -304,8 +313,8 @@
       "price": "無料",
       "released": "2026-02",
       "updated": "2026-08-25",
-      "rating": 4.48,
-      "ratingCount": 93
+      "rating": 4.49,
+      "ratingCount": 94
     },
     {
       "id": 6758904067,
@@ -323,6 +332,7 @@
       "repo": "https://github.com/gekisoba/AACamera",
       "repoPublic": false,
       "lp": null,
+      "android": null,
       "category": "実験・学習",
       "platforms": [
         "iOS"
@@ -350,6 +360,7 @@
       "repo": "https://github.com/gekisoba/UrbanLegendClicker",
       "repoPublic": false,
       "lp": null,
+      "android": null,
       "category": "ゲーム",
       "platforms": [
         "iOS"
@@ -357,8 +368,8 @@
       "price": "無料",
       "released": "2026-01",
       "updated": "2026-08-26",
-      "rating": 4.21,
-      "ratingCount": 132
+      "rating": 4.22,
+      "ratingCount": 134
     },
     {
       "id": 6757092809,
@@ -376,6 +387,7 @@
       "repo": "https://github.com/gekisoba/Library-Management-App",
       "repoPublic": false,
       "lp": "apps/library/",
+      "android": null,
       "category": "ツール",
       "platforms": [
         "iOS"
@@ -404,6 +416,7 @@
       "repo": "https://github.com/gekisoba/visit_log",
       "repoPublic": false,
       "lp": "apps/homon-log/",
+      "android": null,
       "category": "ツール",
       "platforms": [
         "iOS",
@@ -430,6 +443,7 @@
       "repo": "https://github.com/gekisoba/days_since",
       "repoPublic": false,
       "lp": null,
+      "android": null,
       "category": "ツール",
       "platforms": [
         "iOS"
@@ -455,6 +469,7 @@
       "repo": "https://github.com/gekisoba/saiyasune",
       "repoPublic": false,
       "lp": null,
+      "android": null,
       "category": "ツール",
       "platforms": [
         "iOS"
@@ -482,6 +497,7 @@
       "repo": "https://github.com/gekisoba/ClickerTest",
       "repoPublic": false,
       "lp": "apps/clicker/",
+      "android": "https://play.google.com/store/apps/details?id=com.gekisoba.clickercompany",
       "category": "ゲーム",
       "platforms": [
         "iOS",
@@ -489,10 +505,9 @@
       ],
       "price": "無料",
       "released": "2025-05",
-      "updated": "2026-11-20",
-      "rating": 4.56,
-      "ratingCount": 406,
-      "android": "https://play.google.com/store/apps/details?id=com.gekisoba.clickercompany"
+      "updated": "2026-11-25",
+      "rating": 4.57,
+      "ratingCount": 407
     },
     {
       "id": 6743646623,
@@ -509,6 +524,7 @@
       "repo": "https://github.com/gekisoba/MiniSheet",
       "repoPublic": false,
       "lp": null,
+      "android": null,
       "category": "ツール",
       "platforms": [
         "iOS"
@@ -534,6 +550,7 @@
       "repo": "https://github.com/gekisoba/Rieki-chan",
       "repoPublic": false,
       "lp": null,
+      "android": null,
       "category": "ツール",
       "platforms": [
         "iOS"
