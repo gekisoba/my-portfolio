@@ -61,8 +61,8 @@
       "price": "無料",
       "released": "2026-10",
       "updated": "2026-10-17",
-      "rating": 0,
-      "ratingCount": 0
+      "rating": 5,
+      "ratingCount": 1
     },
     {
       "id": 6826477692,
@@ -118,8 +118,8 @@
       "price": "無料",
       "released": "2026-09",
       "updated": "2026-11-29",
-      "rating": 4.73,
-      "ratingCount": 100
+      "rating": 4.68,
+      "ratingCount": 111
     },
     {
       "id": 6806528986,
@@ -285,7 +285,7 @@
       ],
       "price": "無料",
       "released": "2026-04",
-      "updated": "2026-11-25",
+      "updated": "2026-12-06",
       "rating": 4.26,
       "ratingCount": 77
     },
@@ -314,7 +314,7 @@
       "released": "2026-02",
       "updated": "2026-08-25",
       "rating": 4.49,
-      "ratingCount": 94
+      "ratingCount": 95
     },
     {
       "id": 6758904067,
@@ -369,7 +369,7 @@
       "released": "2026-01",
       "updated": "2026-08-26",
       "rating": 4.22,
-      "ratingCount": 134
+      "ratingCount": 135
     },
     {
       "id": 6757092809,
@@ -505,7 +505,7 @@
       ],
       "price": "無料",
       "released": "2025-05",
-      "updated": "2026-11-25",
+      "updated": "2026-12-06",
       "rating": 4.57,
       "ratingCount": 407
     },
