@@ -1,20 +1,20 @@
 {
-  "version": 6,
-  "updatedAt": "2026-10-16",
+  "version": 7,
+  "updatedAt": "2026-12-13",
   "featured": {
-    "bundleId": "com.gekisoba.sweets-factory",
-    "title": "ぽちっとスイーツ工場",
-    "iconUrl": "https://gekisoba.com/assets/icons/sweets-factory.jpg",
-    "url": "https://gekisoba.com/sweets",
-    "subtitle": "ベルトコンベアでお菓子を作る仕分けパズル",
-    "headline": "新作が出ました！",
+    "bundleId": "com.gekisoba.ClickerCompanyOnline",
+    "title": "クリッカーカンパニーオンライン",
+    "iconUrl": "https://gekisoba.com/assets/icons/ClickerCompanyOnline.jpg?v=20261210",
+    "url": "https://apps.apple.com/jp/app/id6843646047",
+    "subtitle": "全員が同じ会社の社員になる、協力型クリッカー",
+    "headline": "12月18日リリース！予約受付中",
     "dialogues": [
-      "新しいゲーム、『ぽちっとスイーツ工場』が出ましたよ。",
-      "流れてくる材料をスイッチで仕分けて、お菓子を作るパズルです。",
-      "焼いて、クリームを塗って、いちごを載せて、トラックへ。",
-      "最初の5面は、無料で遊べるそうです。",
-      "一日の終わりに、工場長さんがひとこと言ってくれるんですって。",
-      "……私がやったら、全部ぐちゃぐちゃになりそうです。"
+      "社長、新作が出るそうですよ。『クリッカーカンパニーオンライン』です。",
+      "今度は、遊んでいる人みんなが、同じ1つの会社の社員になるんですって。",
+      "毎日20時がお給料日で、よく働いた人ほど出世するそうです。",
+      "新入社員から、社長を目指せるそうです。",
+      "12月18日リリースで、25日までに入社すると記念の CR がもらえるそうですよ。",
+      "……社長、まさか転職なんて考えてませんよね？"
     ]
   },
   "androidFeatured": {
@@ -112,6 +112,56 @@
     }
   ],
   "notices": [
+    {
+      "id": "online-2026-12-preorder",
+      "daily": true,
+      "bundleIds": [
+        "com.blogspot.gekisoba.ClickerTest"
+      ],
+      "from": "2026-12-13",
+      "until": "2026-12-17",
+      "url": "https://apps.apple.com/jp/app/id6843646047",
+      "title": {
+        "ja": "『クリッカーカンパニーオンライン』を12/18にリリース",
+        "en": "\"Clicker Company Online\" launches 12/18",
+        "ko": "『클리커 컴퍼니 온라인』 12/18 출시"
+      },
+      "message": {
+        "ja": "遊んでいる全員が、同じ1つの会社の社員になる新作のクリッカーゲームです。\n\n毎日20時が給料日。よく働いた人ほど出世して、社長にもなれます。\n\n12月25日までに入社した人には、リリース記念の CR をプレゼント。ただいま予約受付中です。",
+        "en": "A clicker game where everyone who plays works for the same single company.\n\nPayday is every day at 8 PM (JST), and the hardest workers get promoted, all the way up to President.\n\nJoin by December 25 to get CR as a launch gift. Pre-orders are open now.",
+        "ko": "플레이하는 모두가 같은 하나의 회사의 사원이 되는 클리커 게임입니다.\n\n매일 20시가 월급날. 열심히 일한 사람일수록 승진해 사장도 될 수 있습니다.\n\n12월 25일까지 입사한 분께는 출시 기념 CR을 선물로 드립니다. 지금 사전 예약 중입니다."
+      },
+      "linkTitle": {
+        "ja": "予約する",
+        "en": "Pre-order",
+        "ko": "사전 예약"
+      }
+    },
+    {
+      "id": "online-2026-12-open",
+      "daily": true,
+      "bundleIds": [
+        "com.blogspot.gekisoba.ClickerTest"
+      ],
+      "from": "2026-12-18",
+      "until": "2026-12-25",
+      "url": "https://apps.apple.com/jp/app/id6843646047",
+      "title": {
+        "ja": "『クリッカーカンパニーオンライン』をリリースしました",
+        "en": "\"Clicker Company Online\" is out now",
+        "ko": "『클리커 컴퍼니 온라인』을 출시했습니다"
+      },
+      "message": {
+        "ja": "遊んでいる全員が、同じ1つの会社の社員になる新作のクリッカーゲームです。\n\n今ならまだ、新入社員から社長を目指せます。\n\n12月25日までに入社した人には、リリース記念の CR をプレゼント。",
+        "en": "A clicker game where everyone who plays works for the same single company.\n\nIt's early days, so you can still start as a new hire and aim for President.\n\nJoin by December 25 to get CR as a launch gift.",
+        "ko": "플레이하는 모두가 같은 하나의 회사의 사원이 되는 클리커 게임입니다.\n\n지금이라면 아직 신입사원부터 사장을 노릴 수 있습니다.\n\n12월 25일까지 입사한 분께는 출시 기념 CR을 선물로 드립니다."
+      },
+      "linkTitle": {
+        "ja": "入社する",
+        "en": "Join",
+        "ko": "입사하기"
+      }
+    },
     {
       "id": "clicker-2026-12-group-cross-holding",
       "title": {
