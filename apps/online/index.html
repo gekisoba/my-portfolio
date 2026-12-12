@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>クリッカーカンパニーオンライン テスター募集</title>
-<meta name="description" content="全員が同じ1つの会社の社員になる、クリッカーカンパニーのオンライン版。iPhone・Android で遊んでくれるテスターを募集しています。">
+<title>クリッカーカンパニーオンライン — 全員が同じ1つの会社の社員になる協力型クリッカー</title>
+<meta name="description" content="遊んでいる全員が同じ1つの会社の社員になる協力型クリッカー。毎日20時が給料日、よく押した人ほど出世。iPhone 版は12月18日リリース、App Store で予約受付中。Android 版は準備中です。">
 <link rel="canonical" href="https://gekisoba.com/apps/online/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://gekisoba.com/apps/online/">
-<meta property="og:title" content="クリッカーカンパニーオンライン テスター募集">
-<meta property="og:description" content="全員が同じ1つの会社の社員に。毎日20時が給料日、毎週金曜に辞令。iPhone・Android のテスターを募集しています。">
+<meta property="og:title" content="クリッカーカンパニーオンライン — 12月18日リリース・予約受付中">
+<meta property="og:description" content="遊んでいる全員が同じ1つの会社の社員になる協力型クリッカー。毎日20時が給料日、よく押した人ほど出世。iPhone 版は App Store で予約受付中です。">
 <meta property="og:locale" content="ja_JP">
 <meta name="twitter:card" content="summary">
 <meta property="og:image" content="https://gekisoba.com/assets/icons/ClickerCompanyOnline.jpg?v=20261210">
@@ -17,11 +17,11 @@
 <link rel="stylesheet" href="../../assets/style.css?v=7">
 <link rel="stylesheet" href="../../assets/lp.css?v=7">
 <style>
-  /* 改行と前置きの扱いは、これまでのテスター募集ページと同じ */
+  /* 改行と前置きの扱いはクリッカーカンパニー・UFOクリッカーの LP と同じ */
   main, .lp-tagline, .lp-lead { line-break: strict; }
   .lp-lead { line-height: 2.0; opacity: .9; margin: 0 0 1.4rem; }
   .lp-lead + .features { margin-top: 0; }
-  /* 参加の手順（番号つき） */
+  /* Android の参加の手順（番号つき） */
   .steps { counter-reset: step; display: grid; gap: 1.1rem; }
   .steps .feature { position: relative; padding-left: 3.6rem; }
   .steps .feature::before {
@@ -32,15 +32,18 @@
     background: var(--accent); color: #fff; font-weight: 700; font-size: .9rem;
   }
   .note { color: var(--text-mute); font-size: .88rem; margin: 1rem 0 0; }
-  /* 説明は4つなので2列に（3列だと1つ余る） */
-  @media (min-width: 700px) { .features.two { grid-template-columns: repeat(2, 1fr); } }
+  /* リリース記念のお知らせ */
+  .gift {
+    margin: 1.6rem 0 0; padding: 1rem 1.25rem; border-radius: var(--radius);
+    border: 1px solid var(--accent); background: var(--accent-soft); color: var(--text); font-weight: 600;
+  }
 </style>
 </head>
 <body>
 
 <header class="lp-header">
   <div class="wrap">
-    <a class="back-link" href="../clicker/">← クリッカーカンパニー</a>
+    <a class="back-link" href="../../">← ポートフォリオ</a>
     <span class="spacer"></span>
     <a class="back-link" href="../../privacy/">プライバシーポリシー</a>
   </div>
@@ -51,17 +54,17 @@
     <div class="wrap lp-hero-inner">
       <img class="lp-icon" src="../../assets/icons/ClickerCompanyOnline.jpg?v=20261210" alt="クリッカーカンパニーオンラインのアプリアイコン" width="104" height="104">
       <div class="lp-hero-text">
-        <h1 class="lp-title">クリッカーカンパニーオンライン<br>テスター募集</h1>
-        <p class="lp-tagline">全員が同じ1つの会社の社員になって、デスクを押して会社の売上を稼ぐ、クリッカーカンパニーのオンライン版です。iPhone・Android で遊んでくれるテスターを募集しています。iPhone の人と Android の人は同じ会社で働きます。</p>
+        <h1 class="lp-title">クリッカーカンパニーオンライン</h1>
+        <p class="lp-tagline">遊んでいる全員が、同じ1つの会社の社員になる協力型クリッカーです。デスクを押して会社の売上を稼ぎ、毎日20時に給料をもらい、新入社員から社長を目指します。</p>
         <div class="lp-meta">
           <span class="badge">iPhone</span>
-          <span>iOS 18.2 以上 / TestFlight</span>
+          <span>iOS 18.2 以上 / 12月18日リリース・予約受付中</span>
           <span class="badge">Android</span>
-          <span>Android 7.0 以上 / クローズドテスト</span>
+          <span>準備中・テスター募集中</span>
         </div>
         <div class="lp-actions">
-          <a class="btn btn-primary" href="https://testflight.apple.com/join/u4qWrEmg" target="_blank" rel="noopener">iPhone：TestFlight で参加する</a>
-          <a class="btn" href="#android">Android の参加のしかた</a>
+          <a class="btn btn-primary" href="https://apps.apple.com/jp/app/id6843646047" target="_blank" rel="noopener">App Store で予約する</a>
+          <a class="btn" href="#android">Android 版について</a>
         </div>
       </div>
     </div>
@@ -70,50 +73,63 @@
   <section class="section">
     <div class="wrap">
       <div class="shots">
-        <img src="../../assets/online/1-desk.jpg" alt="デスクを押して働くメイン画面" loading="lazy">
-        <img src="../../assets/online/2-payslip.jpg" alt="毎日20時の給与明細" loading="lazy">
-        <img src="../../assets/online/4-office.jpg" alt="社内の働きの順位" loading="lazy">
-        <img src="../../assets/online/3-join.jpg" alt="名前を選んで入社する画面" loading="lazy">
+        <img src="../../assets/online/store-1-desk.jpg" alt="「全員が同じ会社の社員」デスクを押して働くメイン画面" width="600" height="1303" loading="lazy">
+        <img src="../../assets/online/store-2-payslip.jpg" alt="「毎日20時が給料日」給与明細の画面" width="600" height="1303" loading="lazy">
+        <img src="../../assets/online/store-3-promotion.jpg" alt="「よく押した人ほど出世」営業部の係長に昇進した画面" width="600" height="1303" loading="lazy">
+        <img src="../../assets/online/store-4-party.jpg" alt="「同僚を飲み会に誘う」誘う相手を選ぶ画面" width="600" height="1303" loading="lazy">
+        <img src="../../assets/online/store-5-life.jpg" alt="「家と家具で暮らしを良く」住まいと家具の画面" width="600" height="1303" loading="lazy">
+        <img src="../../assets/online/store-6-goal.jpg" alt="「会社の目標をみんなで」上場を達成した画面" width="600" height="1303" loading="lazy">
       </div>
     </div>
   </section>
 
   <section class="section section-alt">
     <div class="wrap">
-      <div class="section-head"><h2>どんなゲーム？</h2></div>
-      <div class="features two">
-        <div class="feature"><h3>押した分は全部、会社の売上</h3><p>みんなが押した分で、1つの会社が大きくなっていきます。部署が増え、本社が引っ越し、社史に名前が残ります。</p></div>
-        <div class="feature"><h3>毎日20時が給料日</h3><p>その日に1回でも押した人に、会社の売上から給料が出ます。給料で住まいや家具、仕事道具を買って暮らしを良くしていきます。</p></div>
-        <div class="feature"><h3>よく押した人ほど出世</h3><p>係長は毎日、課長は2日ごと、部長と社長は毎週金曜20時の辞令で決まります。新入社員でも社長になれます。</p></div>
-        <div class="feature"><h3>同じ部署の人を飲み会に</h3><p>来るかどうかは相手しだい。上司の飲み会に行くと、翌日のタップが強くなります。</p></div>
+      <div class="section-head"><h2>どんなゲームか</h2></div>
+      <p class="lp-lead">人気作「クリッカーカンパニー」のオンライン版です。<br>押した分は、みんなの会社の売上になります。</p>
+      <div class="features">
+        <div class="feature"><h3>押した分は全部、会社の売上</h3><p>みんなが押した分で、1つの会社が大きくなっていきます。社員が増えると部署ができ、本社が引っ越し、社史に名前が残ります。「上場」「海外進出」など会社の目標を、全員で目指します。</p></div>
+        <div class="feature"><h3>毎日20時が給料日</h3><p>その日に1回でも押した人に、会社の売上から給料が出ます。毎日の給与明細で、今日の会社とあなたの働きが分かります。</p></div>
+        <div class="feature"><h3>よく押した人ほど出世</h3><p>係長は毎日、課長は2日ごと、部長と社長は毎週金曜20時の辞令で決まります。新入社員でも社長になれます。肩書きがつくと、会社のお金で設備を入れて、みんなの売上を伸ばせます。</p></div>
+        <div class="feature"><h3>同じ部署の人を飲み会に</h3><p>同じ部署の人を飲み会に誘えます。来るかどうかは相手しだい。上司の飲み会に行くと、翌日のタップが強くなります。</p></div>
+        <div class="feature"><h3>住まいと家具</h3><p>給料で家を借りたり買ったりして、家具をそろえます。暮らしが良くなると幸福度が上がり、仕事もはかどります。</p></div>
+        <div class="feature"><h3>名前は選ぶだけ</h3><p>修飾語と名字を組み合わせて名前を決めます。アカウントの登録はいりません。機種変更のときは引き継ぎコードで続きから遊べます。</p></div>
+      </div>
+      <p class="gift">12月25日までに入社した人には、リリース記念の CR をプレゼント。</p>
+    </div>
+  </section>
+
+  <section class="section" id="android">
+    <div class="wrap">
+      <div class="section-head"><h2>Android 版について</h2></div>
+      <p class="lp-lead">Android 版は準備中です。<br>Google Play のクローズドテストで、テスターを募集しています（Android 7.0 以上）。</p>
+      <div class="steps">
+        <div class="feature"><h3>テスター用のグループに参加する</h3><p>Google Play で使っている Google アカウントで、<a href="https://groups.google.com/g/gekisoba-android-test" target="_blank" rel="noopener">テスター用の Google グループ</a> に参加します（「グループに参加」を押すだけです）。</p></div>
+        <div class="feature"><h3>テスターになる</h3><p><a href="https://play.google.com/apps/testing/com.gekisoba.clickercompanyonline" target="_blank" rel="noopener">このページ</a> を開き、「テスターになる」を押します。</p></div>
+        <div class="feature"><h3>インストールして出社</h3><p><a href="https://play.google.com/store/apps/details?id=com.gekisoba.clickercompanyonline" target="_blank" rel="noopener">Google Play のページ</a> からインストールします。テスターになる前は「見つかりません」と出ることがあります。少し待ってから開き直してください。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="wrap">
+      <div class="section-head"><h2>よくある質問</h2></div>
+      <div class="faq">
+        <details><summary>課金はありますか？</summary><p>アプリは無料で、広告が入ります。ゲーム内の通貨「CR」をアプリ内課金で買うこともできます（買わなくても遊べます）。</p></details>
+        <details><summary>オフラインでも遊べますか？</summary><p>遊ぶにはインターネットへの接続が必要です。</p></details>
+        <details><summary>給料日や辞令の時刻は？</summary><p>時刻はすべて日本時間です。給料日は毎日20時、部長と社長の辞令は毎週金曜20時です。</p></details>
+        <details><summary>データはどこに保存されますか？</summary><p>ゲームの記録は開発者のサーバーに保存され、名前・肩書き・押した回数などは同じ会社のほかの社員に表示されます。詳しくは<a href="../../privacy/">プライバシーポリシー</a>と<a href="terms/">利用規約</a>をご覧ください。</p></details>
       </div>
     </div>
   </section>
 
   <section class="section">
     <div class="wrap">
-      <div class="section-head"><h2>参加のしかた（iPhone）</h2></div>
-      <div class="steps">
-        <div class="feature"><h3>TestFlight を入れる</h3><p>App Store の公式アプリ「<a href="https://apps.apple.com/jp/app/testflight/id899247664" target="_blank" rel="noopener">TestFlight</a>」を iPhone に入れます。</p></div>
-        <div class="feature"><h3>参加のリンクを開く</h3><p>iPhone で <a href="https://testflight.apple.com/join/u4qWrEmg" target="_blank" rel="noopener">このリンク</a> を開き、「承諾」→「インストール」を押します。</p></div>
-        <div class="feature"><h3>名前を選んで出社</h3><p>アプリを開いて名前を選べば、その日から社員です。アカウントの登録はいりません。</p></div>
-      </div>
-      <div class="section-head" id="android" style="margin-top:2.2rem"><h2>参加のしかた（Android）</h2></div>
-      <div class="steps">
-        <div class="feature"><h3>テスター用のグループに参加する</h3><p>Google Play で使っている Google アカウントで、<a href="https://groups.google.com/g/gekisoba-android-test" target="_blank" rel="noopener">テスター用の Google グループ</a> に参加します（「グループに参加」を押すだけです）。</p></div>
-        <div class="feature"><h3>テスターになる</h3><p><a href="https://play.google.com/apps/testing/com.gekisoba.clickercompanyonline" target="_blank" rel="noopener">このページ</a> を開き、「テスターになる」を押します。</p></div>
-        <div class="feature"><h3>インストールして出社</h3><p><a href="https://play.google.com/store/apps/details?id=com.gekisoba.clickercompanyonline" target="_blank" rel="noopener">Google Play のページ</a> からインストールします。テスターになる前は「見つかりません」と出ることがあります。少し待ってから開き直してください。</p></div>
-      </div>
-      <p class="note">テスト中のデータは、正式リリースの前にリセットします。テスト版では課金はありません。</p>
-    </div>
-  </section>
-
-  <section class="section section-alt">
-    <div class="wrap">
-      <div class="section-head"><h2>見てほしいところ・感想</h2></div>
+      <div class="section-head"><h2>サポート</h2></div>
       <div class="support-box">
-        <p>毎日開きたくなるか、出世の競り合いや飲み会が面白いか、お金や数字のバランス、分かりにくいところを教えてください。TestFlight の「フィードバックを送信」（スクリーンショットを撮ると出ます）か、お問い合わせからどうぞ。個人で開発しているため、すべてに返信できるとは限りませんが、いただいた内容はすべて目を通しています。</p>
+        <p>不具合の報告、ご要望、使い方のご質問はこちらからどうぞ。個人で開発・運営しているため、すべてに返信できるとは限りませんが、いただいた内容はすべて目を通しています。</p>
         <p><a class="btn btn-primary" href="../../support/">お問い合わせ</a> <a class="btn" href="mailto:support@gekisoba.com">メールで問い合わせる</a></p>
+        <p>データの取り扱いについては<a href="../../privacy/">プライバシーポリシー</a>、ご利用の条件は<a href="terms/">利用規約</a>をご覧ください。</p>
       </div>
     </div>
   </section>
@@ -121,7 +137,7 @@
 
 <footer class="site-footer">
   <div class="wrap footer-inner">
-    <p><a href="../clicker/">クリッカーカンパニーの紹介ページへ</a></p>
+    <p><a href="../clicker/">クリッカーカンパニーの紹介ページへ</a> ・ <a href="../../">ポートフォリオに戻る</a></p>
     <p class="footer-note">クリッカーカンパニーオンライン — 個人開発アプリ</p>
   </div>
 </footer>
