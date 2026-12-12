@@ -1,5 +1,5 @@
 {
-  "version": 7,
+  "version": 8,
   "updatedAt": "2026-12-13",
   "featured": {
     "bundleId": "com.gekisoba.ClickerCompanyOnline",
@@ -37,6 +37,19 @@
     ]
   },
   "apps": [
+    {
+      "bundleId": "com.gekisoba.ClickerCompanyOnline",
+      "title": "クリッカーカンパニーオンライン",
+      "iconUrl": "https://gekisoba.com/assets/icons/ClickerCompanyOnline.jpg?v=20261210",
+      "url": "https://apps.apple.com/jp/app/id6843646047",
+      "languages": [
+        "ja",
+        "en"
+      ],
+      "titles": {
+        "en": "Clicker Company Online"
+      }
+    },
     {
       "bundleId": "com.gekisoba.sweets-factory",
       "title": "ぽちっとスイーツ工場",
