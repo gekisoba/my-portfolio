@@ -9,6 +9,29 @@
   },
   "apps": [
     {
+      "id": 6843646047,
+      "bundleId": "com.gekisoba.ClickerCompanyOnline",
+      "name": "クリッカーカンパニーオンライン 協力型経営ゲーム",
+      "fullName": "クリッカーカンパニーオンライン 協力型経営ゲーム",
+      "desc": "",
+      "tags": [],
+      "icon": "assets/icons/ClickerCompanyOnline.jpg",
+      "url": "https://apps.apple.com/jp/app/id6843646047",
+      "repo": null,
+      "repoPublic": false,
+      "lp": null,
+      "android": null,
+      "category": "ゲーム",
+      "platforms": [
+        "iOS"
+      ],
+      "price": null,
+      "released": "2026-12",
+      "updated": "2026-12-18",
+      "rating": 0,
+      "ratingCount": 0
+    },
+    {
       "id": 6828408685,
       "bundleId": "com.gekisoba.ippai-log",
       "name": "いっぱいログ",
@@ -118,8 +141,8 @@
       "price": "無料",
       "released": "2026-09",
       "updated": "2026-11-29",
-      "rating": 4.68,
-      "ratingCount": 111
+      "rating": 4.67,
+      "ratingCount": 118
     },
     {
       "id": 6806528986,
@@ -285,9 +308,9 @@
       ],
       "price": "無料",
       "released": "2026-04",
-      "updated": "2026-12-06",
-      "rating": 4.26,
-      "ratingCount": 77
+      "updated": "2026-12-08",
+      "rating": 4.28,
+      "ratingCount": 80
     },
     {
       "id": 6757972770,
@@ -399,6 +422,32 @@
       "ratingCount": 7
     },
     {
+      "id": 6755621157,
+      "bundleId": "com.blogspot.gekisoba.days-since",
+      "name": "アレから",
+      "fullName": "アレから - 前回から何日？経過日数メモ",
+      "desc": "「前回からの経過日数」を記録するカウンターアプリ。美容院やフィルター交換などの周期管理向け。",
+      "tags": [
+        "SwiftUI",
+        "ウィジェット的用途"
+      ],
+      "icon": "assets/icons/days_since.jpg",
+      "url": "https://apps.apple.com/jp/app/id6755621157",
+      "repo": "https://github.com/gekisoba/days_since",
+      "repoPublic": false,
+      "lp": null,
+      "android": null,
+      "category": "ツール",
+      "platforms": [
+        "iOS"
+      ],
+      "price": "無料",
+      "released": "2025-11",
+      "updated": "2026-03-31",
+      "rating": 4.06,
+      "ratingCount": 17
+    },
+    {
       "id": 6755641312,
       "bundleId": "com.blogspot.gekisoba.homon-log",
       "name": "訪問ログ",
@@ -427,32 +476,6 @@
       "updated": "2026-10-06",
       "rating": 4.09,
       "ratingCount": 11
-    },
-    {
-      "id": 6755621157,
-      "bundleId": "com.blogspot.gekisoba.days-since",
-      "name": "アレから",
-      "fullName": "アレから - 前回から何日？経過日数メモ",
-      "desc": "「前回からの経過日数」を記録するカウンターアプリ。美容院やフィルター交換などの周期管理向け。",
-      "tags": [
-        "SwiftUI",
-        "ウィジェット的用途"
-      ],
-      "icon": "assets/icons/days_since.jpg",
-      "url": "https://apps.apple.com/jp/app/id6755621157",
-      "repo": "https://github.com/gekisoba/days_since",
-      "repoPublic": false,
-      "lp": null,
-      "android": null,
-      "category": "ツール",
-      "platforms": [
-        "iOS"
-      ],
-      "price": "無料",
-      "released": "2025-11",
-      "updated": "2026-03-31",
-      "rating": 4.06,
-      "ratingCount": 16
     },
     {
       "id": 6755532776,
@@ -507,7 +530,7 @@
       "released": "2025-05",
       "updated": "2026-12-06",
       "rating": 4.57,
-      "ratingCount": 407
+      "ratingCount": 409
     },
     {
       "id": 6743646623,
