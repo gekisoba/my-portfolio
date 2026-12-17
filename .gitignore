@@ -1,2 +1,3 @@
 # wrangler のローカルキャッシュ。リポジトリには入れない
 .wrangler/
+.DS_Store
