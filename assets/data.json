@@ -13,19 +13,24 @@
       "bundleId": "com.gekisoba.ClickerCompanyOnline",
       "name": "クリッカーカンパニーオンライン 協力型経営ゲーム",
       "fullName": "クリッカーカンパニーオンライン 協力型経営ゲーム",
-      "desc": "",
-      "tags": [],
+      "desc": "遊んでいる全員が同じ1つの会社の社員になる協力型クリッカー。押した分が会社の売上になり、毎日20時の給料日と辞令で、よく押した人ほど出世していく。",
+      "tags": [
+        "SwiftUI",
+        "StoreKit",
+        "Cloudflare Workers",
+        "D1"
+      ],
       "icon": "assets/icons/ClickerCompanyOnline.jpg",
       "url": "https://apps.apple.com/jp/app/id6843646047",
       "repo": null,
       "repoPublic": false,
-      "lp": null,
+      "lp": "apps/online/",
       "android": null,
       "category": "ゲーム",
       "platforms": [
         "iOS"
       ],
-      "price": null,
+      "price": "無料",
       "released": "2026-12",
       "updated": "2026-12-18",
       "rating": 0,
