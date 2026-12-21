@@ -32,9 +32,9 @@
       ],
       "price": "無料",
       "released": "2026-12",
-      "updated": "2026-12-18",
-      "rating": 0,
-      "ratingCount": 0
+      "updated": "2026-12-20",
+      "rating": 5,
+      "ratingCount": 2
     },
     {
       "id": 6828408685,
@@ -147,7 +147,7 @@
       "released": "2026-09",
       "updated": "2026-11-29",
       "rating": 4.67,
-      "ratingCount": 118
+      "ratingCount": 125
     },
     {
       "id": 6806528986,
@@ -313,9 +313,9 @@
       ],
       "price": "無料",
       "released": "2026-04",
-      "updated": "2026-12-08",
+      "updated": "2026-12-15",
       "rating": 4.28,
-      "ratingCount": 80
+      "ratingCount": 81
     },
     {
       "id": 6757972770,
@@ -341,8 +341,8 @@
       "price": "無料",
       "released": "2026-02",
       "updated": "2026-08-25",
-      "rating": 4.49,
-      "ratingCount": 95
+      "rating": 4.5,
+      "ratingCount": 96
     },
     {
       "id": 6758904067,
@@ -396,8 +396,8 @@
       "price": "無料",
       "released": "2026-01",
       "updated": "2026-08-26",
-      "rating": 4.22,
-      "ratingCount": 135
+      "rating": 4.23,
+      "ratingCount": 137
     },
     {
       "id": 6757092809,
@@ -425,32 +425,6 @@
       "updated": "2026-04-23",
       "rating": 4,
       "ratingCount": 7
-    },
-    {
-      "id": 6755621157,
-      "bundleId": "com.blogspot.gekisoba.days-since",
-      "name": "アレから",
-      "fullName": "アレから - 前回から何日？経過日数メモ",
-      "desc": "「前回からの経過日数」を記録するカウンターアプリ。美容院やフィルター交換などの周期管理向け。",
-      "tags": [
-        "SwiftUI",
-        "ウィジェット的用途"
-      ],
-      "icon": "assets/icons/days_since.jpg",
-      "url": "https://apps.apple.com/jp/app/id6755621157",
-      "repo": "https://github.com/gekisoba/days_since",
-      "repoPublic": false,
-      "lp": null,
-      "android": null,
-      "category": "ツール",
-      "platforms": [
-        "iOS"
-      ],
-      "price": "無料",
-      "released": "2025-11",
-      "updated": "2026-03-31",
-      "rating": 4.06,
-      "ratingCount": 17
     },
     {
       "id": 6755641312,
@@ -481,6 +455,32 @@
       "updated": "2026-10-06",
       "rating": 4.09,
       "ratingCount": 11
+    },
+    {
+      "id": 6755621157,
+      "bundleId": "com.blogspot.gekisoba.days-since",
+      "name": "アレから",
+      "fullName": "アレから - 前回から何日？経過日数メモ",
+      "desc": "「前回からの経過日数」を記録するカウンターアプリ。美容院やフィルター交換などの周期管理向け。",
+      "tags": [
+        "SwiftUI",
+        "ウィジェット的用途"
+      ],
+      "icon": "assets/icons/days_since.jpg",
+      "url": "https://apps.apple.com/jp/app/id6755621157",
+      "repo": "https://github.com/gekisoba/days_since",
+      "repoPublic": false,
+      "lp": null,
+      "android": null,
+      "category": "ツール",
+      "platforms": [
+        "iOS"
+      ],
+      "price": "無料",
+      "released": "2025-11",
+      "updated": "2026-03-31",
+      "rating": 4.06,
+      "ratingCount": 17
     },
     {
       "id": 6755532776,
@@ -533,9 +533,9 @@
       ],
       "price": "無料",
       "released": "2025-05",
-      "updated": "2026-12-06",
-      "rating": 4.57,
-      "ratingCount": 409
+      "updated": "2026-12-15",
+      "rating": 4.56,
+      "ratingCount": 413
     },
     {
       "id": 6743646623,
