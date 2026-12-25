@@ -1,5 +1,5 @@
 {
-  "version": 11,
+  "version": 12,
   "updatedAt": "2026-12-25",
   "featured": {
     "bundleId": "com.gekisoba.ClickerCompanyOnline",
@@ -264,9 +264,9 @@
         "ko": "『클리커 컴퍼니 온라인』 사원 모집 중"
       },
       "message": {
-        "ja": "遊んでいる全員が、同じ1つの会社の社員になるクリッカーゲームです。\n\n毎日20時が給料日、毎週金曜の20時に辞令が出ます。よく働いた人は、新入社員から係長、課長、部長へと出世していきます。",
-        "en": "A clicker game where everyone who plays works for the same single company.\n\nPayday is every day at 8 PM (JST), and new assignments come out every Friday at 8 PM. Work hard and you can rise from new hire to Supervisor, Section Manager and Department Head.",
-        "ko": "플레이하는 모두가 같은 하나의 회사의 사원이 되는 클리커 게임입니다.\n\n매일 20시가 월급날, 매주 금요일 20시에 인사 발령이 나옵니다. 열심히 일한 사람은 신입사원에서 계장, 과장, 부장으로 승진합니다."
+        "ja": "遊んでいる全員が、同じ1つの会社の社員になるクリッカーゲームです。\n\n毎日20時が給料日、毎週金曜の20時に辞令が出ます。よく働いた人は、新入社員から係長、課長、部長へと出世していきます。\n\n年末年始は「社内BGM総選挙」を開催中。カンパニーの部署のキャラクターたちの歌に、投票できます（1月8日20時まで）。",
+        "en": "A clicker game where everyone who plays works for the same single company.\n\nPayday is every day at 8 PM (JST), and new assignments come out every Friday at 8 PM. Work hard and you can rise from new hire to Supervisor, Section Manager and Department Head.\n\nThe \"Office BGM Election\" is on over the holidays. Vote for the songs sung by the characters of Clicker Company's departments (until January 8, 8 PM JST).",
+        "ko": "플레이하는 모두가 같은 하나의 회사의 사원이 되는 클리커 게임입니다.\n\n매일 20시가 월급날, 매주 금요일 20시에 인사 발령이 나옵니다. 열심히 일한 사람은 신입사원에서 계장, 과장, 부장으로 승진합니다.\n\n연말연시에는 「사내 BGM 총선거」를 개최 중. 컴퍼니 부서 캐릭터들의 노래에 투표할 수 있습니다(1월 8일 20시까지)."
       },
       "linkTitle": {
         "ja": "入社する",
