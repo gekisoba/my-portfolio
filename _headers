@@ -10,7 +10,13 @@
 /assets/style.css
   Cache-Control: no-cache
 
-/assets/main.js
+/assets/home.css
+  Cache-Control: no-cache
+
+/assets/home.js
+  Cache-Control: no-cache
+
+/assets/lp-bold.css
   Cache-Control: no-cache
 
 /assets/data.json

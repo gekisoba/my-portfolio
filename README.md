@@ -8,10 +8,13 @@ https://gekisoba.com/
 
 ```
 .
-├── index.html          # ページ本体（表示するデータは JS で流し込み）
+├── index.html          # トップページ（最初の画面と代表作は直書き、一覧は JS で流し込み）
 ├── assets/
-│   ├── style.css       # スタイル（ライト / ダーク両対応）
-│   ├── main.js         # data.json を読み込んで描画・絞り込み
+│   ├── home.css        # トップページのスタイル
+│   ├── home.js         # data.json を読み込んで描画・絞り込み
+│   ├── style.css       # 紹介ページなどの共通スタイル（ライト / ダーク両対応）
+│   ├── lp.css          # 紹介ページの部品
+│   ├── lp-bold.css     # 紹介ページの見た目。色は body の t-<slug> で決める
 │   ├── data.json       # 掲載する作品データ（ここだけ直せば内容が変わる）
 │   └── icons/          # App Store のアプリアイコン
 ├── _headers            # Cloudflare のレスポンスヘッダ設定
@@ -116,8 +119,9 @@ python3 -m http.server 8000
 - `retired` … 過去に公開していて現在は配信を終了したアプリ
 - `others` … ストアに出していない試作・自作ツール。`public: true` のものだけ GitHub リンクを表示します。`status`（例: `"開発休止中"` `"試作で終了"`）を入れると名前の下に小さく出ます
 
-`retired` と `others` は「名前＋一行」の短い一覧で、最初の5件だけ表示し、残りは「もっと見る」で開きます（`main.js` の `renderCompact`）。
-- `profile` … 名前・肩書き・リード文・各種リンク
+`retired` と `others` は「名前＋一行」の短い一覧で、見出しを押すと開きます（`home.js`）。
+
+代表作と最初の画面（新作）は `index.html` に直接書いてあります。評価の数字だけ `data.json` から入ります。
 
 編集して `git push` すれば、Cloudflare が自動でデプロイします。
 

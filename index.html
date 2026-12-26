@@ -3,140 +3,125 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Masamichi Nakada — 個人開発ポートフォリオ</title>
-<meta name="description" content="Swift / SwiftUI で iOS・macOS アプリを個人開発しています。App Store 公開アプリ21本と、そのほかの制作物のまとめ。">
+<title>gekisoba — 個人開発アプリ</title>
+<meta name="description" content="放置ゲームから業務ツールまで、iOS・macOS・Android アプリを個人開発しています。新作「クリッカーカンパニーオンライン」と、App Store 公開アプリ21本のまとめ。">
 <link rel="canonical" href="https://gekisoba.com/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://gekisoba.com/">
-<meta property="og:title" content="Masamichi Nakada — 個人開発ポートフォリオ">
-<meta property="og:description" content="Swift / SwiftUI で iOS・macOS アプリを個人開発しています。App Store 公開アプリ21本と、そのほかの制作物のまとめ。">
+<meta property="og:title" content="gekisoba — 個人開発アプリ">
+<meta property="og:description" content="放置ゲームから業務ツールまで、iOS・macOS・Android アプリを個人開発しています。新作「クリッカーカンパニーオンライン」と、App Store 公開アプリ21本のまとめ。">
 <meta property="og:locale" content="ja_JP">
+<meta property="og:image" content="https://gekisoba.com/assets/icons/ClickerCompanyOnline.jpg?v=20261210">
 <meta name="twitter:card" content="summary">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛠️</text></svg>">
-<link rel="preload" href="assets/data.json?v=15" as="fetch" crossorigin>
-<link rel="stylesheet" href="assets/style.css?v=17">
+<link rel="stylesheet" href="assets/home.css?v=1">
 </head>
 <body>
 <a class="skip" href="#main">本文へスキップ</a>
-
-<header class="site-header">
-  <div class="wrap header-inner">
-    <a class="brand" href="#top">gekisoba<span class="dot">.</span></a>
-    <nav class="nav">
-      <a href="#apps">公開アプリ</a>
-      <a href="#play">ブラウザで遊ぶ</a>
-      <a href="#retired">公開終了</a>
-      <a href="#works">その他の制作物</a>
-      <a href="#about">About</a>
-    </nav>
-    <button class="theme-toggle" type="button" aria-label="配色を切り替える" title="配色を切り替える">
-      <span class="theme-icon" aria-hidden="true">◐</span>
-    </button>
-  </div>
-</header>
-
+<header class="top"><div class="wrap">
+  <a class="brand" href="#main">gekisoba.</a>
+  <nav aria-label="ページ内"><a href="#works">代表作</a><a href="#apps">全アプリ</a><a href="#play">ブラウザで遊ぶ</a><a href="#about">About</a></nav>
+  <button class="theme-toggle" type="button" aria-label="配色を切り替える">◐</button>
+</div></header>
 <main id="main">
-  <section class="hero" id="top">
-    <div class="wrap">
-      <p class="eyebrow" data-profile="title">個人開発者 / iOS・macOS アプリ</p>
-      <h1 class="hero-title" data-profile="name">Masamichi Nakada</h1>
-      <p class="hero-lead" data-profile="lead">Swift と SwiftUI で、放置ゲームから業務ツールまで幅広く個人開発しています。企画・実装・ストア運用まで一人で回すのが基本スタイルです。</p>
-      <div class="hero-actions">
-        <a class="btn btn-primary" data-profile-link="appstore" href="#">App Store の開発者ページ</a>
-        <a class="btn" data-profile-link="github" href="#">GitHub</a>
+  <section class="hero feature" id="online"><div class="wrap hero-inner">
+    <div class="hero-text">
+      <p class="feature-tag">新作</p>
+      <h1>クリッカー<br>カンパニー<br>オンライン</h1>
+      <p class="feature-catch">全員が、同じ1つの会社の社員。</p>
+      <p class="hero-lead">あなたが押した分は、みんなの会社の売上になる。毎日20時に給料が出て、よく押した人ほど出世していく。</p>
+      <p class="hero-links"><a class="main" href="https://apps.apple.com/jp/app/id6843646047" target="_blank" rel="noopener">App Store で入手</a><a href="apps/online/">詳しく見る</a><a href="apps/online/#android">Android 版について</a></p>
+    </div>
+    <div class="hero-phones">
+      <img class="phone p1" src="assets/online/store-1-desk.jpg" alt="デスクを押して働くメイン画面" width="600" height="1303">
+      <img class="phone p2" src="assets/online/store-3-promotion.jpg" alt="営業部の係長に昇進した画面" width="600" height="1303">
+      <img class="phone p3" src="assets/online/3-join.jpg" alt="入社のご案内の画面。名前を選んで出社する" width="600" height="1304">
+    </div>
+  </div></section>
+  <section class="intro"><div class="wrap">
+    <h2>ひとりで作ったアプリ、<span style="white-space:nowrap"><span id="n-apps">21</span>本。</span></h2>
+    <div>
+      <p>Swift と SwiftUI で、放置ゲームから業務ツールまで、企画・実装・ストア運用を一人で回しています。</p>
+      <p class="hero-facts" id="facts">&nbsp;</p>
+      <p class="intro-links"><a href="https://apps.apple.com/jp/developer/id1616494891" target="_blank" rel="noopener">App Store</a><a href="https://github.com/gekisoba" target="_blank" rel="noopener">GitHub</a></p>
+    </div>
+  </div></section>
+  <div id="works">
+  <section class="band band-company">
+    <div class="wrap band-inner">
+      <div class="band-text">
+        <h2>クリッカー<wbr>カンパニー</h2>
+        <p class="band-desc">会社を大きくしていく放置クリッカー。上場すると、友達とおたがいの株を売り買いできる。</p>
+        <p class="band-meta" data-app="6744040862">&nbsp;</p>
+        <p class="band-links"><a class="main" href="apps/clicker/">詳しく見る</a>
+        <a href="https://apps.apple.com/jp/app/id6744040862" target="_blank" rel="noopener">App Store</a>
+        <a href="https://play.google.com/store/apps/details?id=com.gekisoba.clickercompany" target="_blank" rel="noopener">Google Play</a></p>
       </div>
-      <dl class="stats" id="stats"></dl>
+      <div class="band-shots"><img class="phone front" src="assets/screenshots/clicker/main.jpg" alt="資産総額とクリックボタンが並ぶオフィスの画面" width="552" height="1200" loading="lazy"><img class="phone back" src="assets/screenshots/clicker/roster.jpg" alt="顔写真と肩書きが並ぶ社員名簿" width="552" height="1200" loading="lazy"></div>
     </div>
   </section>
-
-  <!-- お知らせ（新作）があるあいだは、自己紹介との間を空けすぎないよう上の余白を詰める（お知らせを外すときは style も外す） -->
-  <section class="section" id="apps" style="padding-top: 0">
-    <div class="wrap">
-      <a class="notice-card" href="apps/online/" style="margin: 0 0 clamp(2.5rem, 6vw, 4rem)">
-        <img class="notice-icon" src="assets/icons/ClickerCompanyOnline.jpg?v=20261210" alt="" width="72" height="72">
-        <span class="notice-body">
-          <span class="notice-tag">新作</span>
-          <span class="notice-title">クリッカーカンパニーオンライン</span>
-          <span class="notice-text">遊んでいる全員が同じ1つの会社の社員になる、協力型クリッカーです。iPhone 版は App Store で配信中です。Android 版は準備中で、テスターを募集しています。</span>
-        </span>
-        <span class="notice-cta">詳しく見る →</span>
-      </a>
-      <div class="section-head">
-        <h2>公開アプリ</h2>
-        <p class="section-note">App Store で配信中のアプリ。すべて企画から実装・ストア運用まで個人で担当しています。</p>
+  <section class="band band-ana">
+    <div class="wrap band-inner">
+      <div class="band-text">
+        <h2>素晴らしい穴</h2>
+        <p class="band-desc">山をひとつ、底まで掘り下げて鉱石と遺跡と埋蔵金を探す。絵は画像を使わず、ぜんぶコードで描いた。</p>
+        <p class="band-meta" data-app="6811329701">&nbsp;</p>
+        <p class="band-links"><a class="main" href="apps/subarashii-ana/">詳しく見る</a>
+        <a href="https://apps.apple.com/jp/app/id6811329701" target="_blank" rel="noopener">App Store</a>
+        <a href="https://play.google.com/store/apps/details?id=com.gekisoba.subarashiiana" target="_blank" rel="noopener">Google Play</a></p>
       </div>
-      <div class="toolbar">
-        <div class="filters" id="filters" role="group" aria-label="カテゴリで絞り込み"></div>
-        <div class="sort">
-          <label for="sort-select">並び順</label>
-          <select id="sort-select">
-            <option value="popular">人気順（レビュー数）</option>
-            <option value="newest">新着順</option>
-            <option value="rating">評価順</option>
-          </select>
-        </div>
-      </div>
-      <ul class="app-grid" id="app-grid"></ul>
+      <div class="band-shots"><img class="phone front" src="assets/screenshots/subarashii-ana/2.jpg?v=2" alt="地下128mを掘り進んでいるところ" width="614" height="1335" loading="lazy"><img class="phone back" src="assets/screenshots/subarashii-ana/1.jpg?v=2" alt="夜空の下に山の断面図と山小屋が見えるタイトル画面" width="614" height="1335" loading="lazy"></div>
     </div>
   </section>
-
-  <section class="section section-alt" id="play">
-    <div class="wrap">
-      <div class="section-head">
-        <h2>ブラウザで遊べる</h2>
-        <p class="section-note">インストール不要で、いますぐ試せる体験版・試作・ツール。</p>
+  <section class="band band-ufo">
+    <div class="wrap band-inner">
+      <div class="band-text">
+        <h2>UFO<wbr>クリッカー</h2>
+        <p class="band-desc">宇宙人となって地球人をアブダクションする放置ゲーム。転生と時空研究で、どこまでもやり込める。</p>
+        <p class="band-meta" data-app="6762073469">&nbsp;</p>
+        <p class="band-links"><a class="main" href="apps/ufo/">詳しく見る</a>
+        <a href="https://apps.apple.com/jp/app/id6762073469" target="_blank" rel="noopener">App Store</a>
+        <a href="https://play.google.com/store/apps/details?id=com.gekisoba.ufoclicker" target="_blank" rel="noopener">Google Play</a></p>
       </div>
-      <ul class="play-list" id="play-list"></ul>
+      <div class="band-shots"><img class="phone front" src="assets/screenshots/ufo/invasion.jpg" alt="8段階の侵略層が並び、誘拐件数が増えていく画面" width="552" height="1199" loading="lazy"><img class="phone back" src="assets/screenshots/ufo/extinction.jpg" alt="「人類は絶滅しました」の侵略完了レポート" width="552" height="1199" loading="lazy"></div>
     </div>
   </section>
-
-  <section class="section" id="retired">
-    <div class="wrap">
-      <div class="section-head">
-        <h2>過去に公開していたアプリ</h2>
-        <p class="section-note">App Store で配信していたアプリ。現在は配信を終了しています。</p>
+  <section class="band band-homon">
+    <div class="wrap band-inner">
+      <div class="band-text">
+        <h2>訪問ログ</h2>
+        <p class="band-desc">営業向けの訪問記録アプリ。訪問先を1タップで「大体この辺」として残し、マップで見渡せる。</p>
+        <p class="band-meta" data-app="6755641312">&nbsp;</p>
+        <p class="band-links"><a class="main" href="apps/homon-log/">詳しく見る</a>
+        <a href="https://apps.apple.com/jp/app/id6755641312" target="_blank" rel="noopener">App Store</a></p>
       </div>
-      <ul class="compact-list" id="retired-list"></ul>
+      <div class="band-shots"><img class="phone front" src="assets/screenshots/homon-log/1.jpg?v=2" alt="間が空いたお客さまが上に並ぶ顧客一覧の画面" width="614" height="1334" loading="lazy"><img class="phone back" src="assets/screenshots/homon-log/2.jpg?v=2" alt="記録したお客さまの場所がピンで並ぶマップ画面" width="614" height="1334" loading="lazy"></div>
     </div>
   </section>
-
-  <section class="section section-alt" id="works">
-    <div class="wrap">
-      <div class="section-head">
-        <h2>その他の制作物</h2>
-        <p class="section-note">ストア未公開の実験・試作・自作ツール。技術の検証を目的に作ったものが中心です。</p>
-      </div>
-      <ul class="compact-list" id="work-list"></ul>
-    </div>
-  </section>
-
-  <section class="section" id="about">
-    <div class="wrap about-grid">
-      <div>
-        <h2>About</h2>
-        <p>Swift / SwiftUI を中心に、iOS・macOS 向けのアプリを個人で開発しています。放置ゲームのようなゲーム系から、営業支援や蔵書管理といった業務寄りのツールまで、ジャンルを絞らずに作り続けているのが特徴です。</p>
-        <p>企画・設計・実装だけでなく、StoreKit による課金導線、AdMob の広告実装、ASO（キーワード順位の計測・改善）、リリース後の指標づくりまで一人で回しています。順位計測ツールや A/B テスト計算機のように、運用で必要になった道具はそのまま自作しています。</p>
-      </div>
-      <div class="about-side">
-        <h3>使っている技術</h3>
-        <ul class="chips" id="skill-chips"></ul>
-        <h3>リンク</h3>
-        <ul class="link-list">
-          <li><a data-profile-link="github" href="#">GitHub — gekisoba</a></li>
-          <li><a data-profile-link="appstore" href="#">App Store — Masamichi Nakada</a></li>
-        </ul>
-      </div>
-    </div>
-  </section>
-</main>
-
-<footer class="site-footer">
-  <div class="wrap footer-inner">
-    <p>&copy; <span id="year"></span> Masamichi Nakada</p>
-    <p class="footer-note"><a href="support/">サポート</a> ・ <a href="privacy/">プライバシーポリシー</a></p>
   </div>
-</footer>
-
-<script src="assets/main.js?v=15"></script>
+  <section class="plain" id="apps"><div class="wrap">
+    <h2>全アプリ</h2>
+    <div class="filters" id="filters" role="group" aria-label="カテゴリで絞り込み"></div>
+    <ul class="tiles" id="tiles"></ul>
+  </div></section>
+  <section class="plain play" id="play"><div class="wrap">
+    <h2>ブラウザで遊べる</h2>
+    <ul class="play-grid" id="play-grid"></ul>
+  </div></section>
+  <section class="plain" id="more"><div class="wrap">
+    <h2>そのほか</h2>
+    <details><summary>過去に公開していたアプリ<span id="n-retired"></span></summary><ul class="rows" id="retired"></ul></details>
+    <details><summary>ストア未公開の試作・自作ツール<span id="n-others"></span></summary><ul class="rows" id="others"></ul></details>
+  </div></section>
+  <section class="plain about" id="about"><div class="wrap">
+    <h2>About</h2>
+    <div class="about-text">
+      <p>Swift / SwiftUI を中心に、iOS・macOS 向けのアプリを個人で開発しています。放置ゲームのようなゲーム系から、営業支援や蔵書管理といった業務寄りのツールまで、ジャンルを絞らずに作り続けているのが特徴です。</p>
+      <p>企画・設計・実装だけでなく、StoreKit による課金導線、AdMob の広告実装、ASO（キーワード順位の計測・改善）、リリース後の指標づくりまで一人で回しています。順位計測ツールや A/B テスト計算機のように、運用で必要になった道具はそのまま自作しています。</p>
+    </div>
+  </div></section>
+</main>
+<footer><div class="wrap"><span>&copy; <span id="year">2026</span> gekisoba</span><span><a href="support/">サポート</a>　<a href="privacy/">プライバシーポリシー</a></span></div></footer>
+<script src="assets/home.js?v=1"></script>
 </body>
 </html>
