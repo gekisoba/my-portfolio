@@ -1,6 +1,6 @@
 {
-  "version": 12,
-  "updatedAt": "2026-12-25",
+  "version": 13,
+  "updatedAt": "2026-12-26",
   "featured": {
     "bundleId": "com.gekisoba.ClickerCompanyOnline",
     "title": "クリッカーカンパニーオンライン",
@@ -17,22 +17,19 @@
     ]
   },
   "androidFeatured": {
-    "bundleId": "com.blogspot.gekisoba.UFOClicker",
-    "title": "UFOクリッカー",
-    "iconUrl": "https://gekisoba.com/assets/icons/UFOClicker.jpg",
-    "bundledImage": "ufo",
-    "url": "https://gekisoba.com/apps/ufo/",
-    "androidPackage": "com.gekisoba.ufoclicker",
-    "subtitle": "宇宙人になって、人類を誘拐しつくす放置ゲーム",
+    "bundleId": "com.gekisoba.ClickerCompanyOnline",
+    "title": "クリッカーカンパニーオンライン",
+    "iconUrl": "https://gekisoba.com/assets/icons/ClickerCompanyOnline.jpg?v=20261210",
+    "url": "https://gekisoba.com/apps/online/",
+    "androidPackage": "com.gekisoba.clickercompanyonline",
+    "subtitle": "全員が同じ会社の社員になる、協力型クリッカー",
     "headline": "Android版が出ました！",
     "dialogues": [
-      "UFOクリッカーが、Android でも遊べるようになりましたよ。",
-      "宇宙人になって、人類をひとりずつ連れ去るゲームです。",
-      "牛も、ついでに。",
-      "連れ去った人数は、放っておいても増えていくんです。",
-      "実績は、本当にあったUFO事件がもとになっているそうですよ。",
-      "……最近、夜になると窓の外が明るくないですか？",
-      "ふふ、ただの街灯ですよ。きっと。"
+      "社長、『クリッカーカンパニーオンライン』が、Android でも遊べるようになりましたよ。",
+      "今度は、遊んでいる人みんなが、同じ1つの会社の社員になるんですって。",
+      "毎日20時がお給料日で、よく働いた人ほど出世するそうです。",
+      "新入社員から、社長を目指せるそうです。",
+      "……社長、まさか転職なんて考えてませんよね？"
     ]
   },
   "apps": [
@@ -47,7 +44,8 @@
       ],
       "titles": {
         "en": "Clicker Company Online"
-      }
+      },
+      "androidPackage": "com.gekisoba.clickercompanyonline"
     },
     {
       "bundleId": "com.gekisoba.sweets-factory",
