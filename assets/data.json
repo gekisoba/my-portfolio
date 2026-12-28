@@ -32,9 +32,9 @@
       ],
       "price": "無料",
       "released": "2026-12",
-      "updated": "2026-12-20",
-      "rating": 5,
-      "ratingCount": 2
+      "updated": "2026-12-28",
+      "rating": 4.67,
+      "ratingCount": 6
     },
     {
       "id": 6828408685,
@@ -62,33 +62,6 @@
       "price": "無料",
       "released": "2026-11",
       "updated": "2026-11-18",
-      "rating": 5,
-      "ratingCount": 1
-    },
-    {
-      "id": 6821617368,
-      "bundleId": "com.gekisoba.sweets-factory",
-      "name": "ぽちっとスイーツ工場",
-      "fullName": "ぽちっとスイーツ工場 - お菓子の仕分けパズル",
-      "desc": "材料を仕分けてお菓子を作る工場パズル。ブラウザ版を Swift に移植し、90回分のプレイ記録で動きの一致を確かめた。",
-      "tags": [
-        "SwiftUI",
-        "StoreKit 2",
-        "移植"
-      ],
-      "icon": "assets/icons/sweets-factory.jpg",
-      "url": "https://apps.apple.com/jp/app/id6821617368",
-      "repo": null,
-      "repoPublic": false,
-      "lp": "/apps/sweets/",
-      "android": null,
-      "category": "ゲーム",
-      "platforms": [
-        "iOS"
-      ],
-      "price": "無料",
-      "released": "2026-10",
-      "updated": "2026-10-17",
       "rating": 5,
       "ratingCount": 1
     },
@@ -122,6 +95,33 @@
       "ratingCount": 1
     },
     {
+      "id": 6821617368,
+      "bundleId": "com.gekisoba.sweets-factory",
+      "name": "ぽちっとスイーツ工場",
+      "fullName": "ぽちっとスイーツ工場 - お菓子の仕分けパズル",
+      "desc": "材料を仕分けてお菓子を作る工場パズル。ブラウザ版を Swift に移植し、90回分のプレイ記録で動きの一致を確かめた。",
+      "tags": [
+        "SwiftUI",
+        "StoreKit 2",
+        "移植"
+      ],
+      "icon": "assets/icons/sweets-factory.jpg",
+      "url": "https://apps.apple.com/jp/app/id6821617368",
+      "repo": null,
+      "repoPublic": false,
+      "lp": "/apps/sweets/",
+      "android": null,
+      "category": "ゲーム",
+      "platforms": [
+        "iOS"
+      ],
+      "price": "無料",
+      "released": "2026-10",
+      "updated": "2026-10-17",
+      "rating": 5,
+      "ratingCount": 1
+    },
+    {
       "id": 6811329701,
       "bundleId": "com.blogspot.gekisoba.subarashii-ana",
       "name": "素晴らしい穴",
@@ -146,8 +146,8 @@
       "price": "無料",
       "released": "2026-09",
       "updated": "2026-11-29",
-      "rating": 4.67,
-      "ratingCount": 125
+      "rating": 4.68,
+      "ratingCount": 127
     },
     {
       "id": 6806528986,
@@ -534,8 +534,8 @@
       "price": "無料",
       "released": "2025-05",
       "updated": "2026-12-15",
-      "rating": 4.56,
-      "ratingCount": 413
+      "rating": 4.57,
+      "ratingCount": 414
     },
     {
       "id": 6743646623,
