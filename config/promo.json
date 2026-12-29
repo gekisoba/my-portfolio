@@ -1,6 +1,6 @@
 {
-  "version": 13,
-  "updatedAt": "2026-12-26",
+  "version": 14,
+  "updatedAt": "2026-12-30",
   "featured": {
     "bundleId": "com.gekisoba.ClickerCompanyOnline",
     "title": "クリッカーカンパニーオンライン",
@@ -198,7 +198,7 @@
       }
     },
     {
-      "id": "online-2026-12-open",
+      "id": "online-2027-01-listing",
       "daily": true,
       "bundleIds": [
         "com.blogspot.gekisoba.ClickerTest"
@@ -207,14 +207,14 @@
       "until": "2026-12-30",
       "url": "https://apps.apple.com/jp/app/id6843646047",
       "title": {
-        "ja": "『クリッカーカンパニーオンライン』社員募集中",
-        "en": "\"Clicker Company Online\" is hiring",
-        "ko": "『클리커 컴퍼니 온라인』 사원 모집 중"
+        "ja": "あなたの会社が『クリッカーカンパニーオンライン』に上場します",
+        "en": "Your company could be listed in \"Clicker Company Online\"",
+        "ko": "당신의 회사가 『클리커 컴퍼니 온라인』에 상장됩니다"
       },
       "message": {
-        "ja": "遊んでいる全員が、同じ1つの会社の社員になるクリッカーゲームです。\n\n毎日20時が給料日、毎週金曜の20時に辞令が出ます。よく働いた人は、新入社員から係長、課長、部長へと出世していきます。\n\n年末年始は「社内BGM総選挙」を開催中。カンパニーの部署のキャラクターたちの歌に、投票できます（1月8日20時まで）。",
-        "en": "A clicker game where everyone who plays works for the same single company.\n\nPayday is every day at 8 PM (JST), and new assignments come out every Friday at 8 PM. Work hard and you can rise from new hire to Supervisor, Section Manager and Department Head.\n\nThe \"Office BGM Election\" is on over the holidays. Vote for the songs sung by the characters of Clicker Company's departments (until January 8, 8 PM JST).",
-        "ko": "플레이하는 모두가 같은 하나의 회사의 사원이 되는 클리커 게임입니다.\n\n매일 20시가 월급날, 매주 금요일 20시에 인사 발령이 나옵니다. 열심히 일한 사람은 신입사원에서 계장, 과장, 부장으로 승진합니다.\n\n연말연시에는 「사내 BGM 총선거」를 개최 중. 컴퍼니 부서 캐릭터들의 노래에 투표할 수 있습니다(1월 8일 20시까지)."
+        "ja": "『クリッカーカンパニーオンライン』に、社員が株を売買できる株式市場ができます。最初に上場するのは、カンパニーの社長のみなさんの会社です。\n\n対象は、1月11日（月）朝の審査のあとに「プライム」にいる会社。最大35社で、超えたときはプライムに入った順です。まだの会社も、この審査で上がれば間に合います。\n\n取引が始まる日は、決まりしだいお知らせします。\n\n「社内BGM総選挙」も開催中です（1月8日20時まで）。",
+        "en": "\"Clicker Company Online\" is getting a stock market where employees can trade shares. The first companies listed will be yours, the presidents of Clicker Company.\n\nCompanies in the Prime market after the review on the morning of Monday, January 11 (JST) will be listed: up to 35, in the order they reached Prime. If you're not there yet, moving up in that review still counts.\n\nWe'll announce when trading starts once it's decided.\n\nThe \"Office BGM Election\" is also on (until January 8, 8 PM JST).",
+        "ko": "『클리커 컴퍼니 온라인』에 사원들이 주식을 사고팔 수 있는 주식시장이 생깁니다. 처음 상장되는 것은 컴퍼니 사장님들의 회사입니다.\n\n대상은 1월 11일(월) 아침 심사 후 「프라임」에 있는 회사. 최대 35개사이며, 넘을 경우 프라임에 오른 순서입니다. 아직인 회사도 이 심사에서 올라가면 됩니다.\n\n거래 시작일은 정해지는 대로 알려 드리겠습니다.\n\n「사내 BGM 총선거」도 개최 중입니다(1월 8일 20시까지)."
       },
       "linkTitle": {
         "ja": "入社する",
@@ -223,7 +223,32 @@
       }
     },
     {
-      "id": "online-2026-12-open",
+      "id": "online-2027-01-listing",
+      "daily": true,
+      "bundleIds": [
+        "com.gekisoba.clickercompany"
+      ],
+      "from": "2026-12-30",
+      "until": "2026-12-30",
+      "url": "https://gekisoba.com/apps/online/",
+      "title": {
+        "ja": "あなたの会社が『クリッカーカンパニーオンライン』に上場します",
+        "en": "Your company could be listed in \"Clicker Company Online\"",
+        "ko": "당신의 회사가 『클리커 컴퍼니 온라인』에 상장됩니다"
+      },
+      "message": {
+        "ja": "『クリッカーカンパニーオンライン』に、社員が株を売買できる株式市場ができます。最初に上場するのは、カンパニーの社長のみなさんの会社です。\n\n対象は、1月11日（月）朝の審査のあとに「プライム」にいる会社。最大35社で、超えたときはプライムに入った順です。まだの会社も、この審査で上がれば間に合います。\n\n取引が始まる日は、決まりしだいお知らせします。\n\n「社内BGM総選挙」も開催中です（1月8日20時まで）。",
+        "en": "\"Clicker Company Online\" is getting a stock market where employees can trade shares. The first companies listed will be yours, the presidents of Clicker Company.\n\nCompanies in the Prime market after the review on the morning of Monday, January 11 (JST) will be listed: up to 35, in the order they reached Prime. If you're not there yet, moving up in that review still counts.\n\nWe'll announce when trading starts once it's decided.\n\nThe \"Office BGM Election\" is also on (until January 8, 8 PM JST).",
+        "ko": "『클리커 컴퍼니 온라인』에 사원들이 주식을 사고팔 수 있는 주식시장이 생깁니다. 처음 상장되는 것은 컴퍼니 사장님들의 회사입니다.\n\n대상은 1월 11일(월) 아침 심사 후 「프라임」에 있는 회사. 최대 35개사이며, 넘을 경우 프라임에 오른 순서입니다. 아직인 회사도 이 심사에서 올라가면 됩니다.\n\n거래 시작일은 정해지는 대로 알려 드리겠습니다.\n\n「사내 BGM 총선거」도 개최 중입니다(1월 8일 20시까지)."
+      },
+      "linkTitle": {
+        "ja": "入社する",
+        "en": "Join",
+        "ko": "입사하기"
+      }
+    },
+    {
+      "id": "online-2027-01-listing",
       "daily": true,
       "bundleIds": [
         "com.blogspot.gekisoba.ClickerTest"
@@ -232,14 +257,14 @@
       "until": "2027-01-02",
       "url": "https://apps.apple.com/jp/app/id6843646047",
       "title": {
-        "ja": "『クリッカーカンパニーオンライン』社員募集中",
-        "en": "\"Clicker Company Online\" is hiring",
-        "ko": "『클리커 컴퍼니 온라인』 사원 모집 중"
+        "ja": "あなたの会社が『クリッカーカンパニーオンライン』に上場します",
+        "en": "Your company could be listed in \"Clicker Company Online\"",
+        "ko": "당신의 회사가 『클리커 컴퍼니 온라인』에 상장됩니다"
       },
       "message": {
-        "ja": "遊んでいる全員が、同じ1つの会社の社員になるクリッカーゲームです。\n\n毎日20時が給料日、毎週金曜の20時に辞令が出ます。よく働いた人は、新入社員から係長、課長、部長へと出世していきます。\n\n年末年始は「社内BGM総選挙」を開催中。カンパニーの部署のキャラクターたちの歌に、投票できます（1月8日20時まで）。",
-        "en": "A clicker game where everyone who plays works for the same single company.\n\nPayday is every day at 8 PM (JST), and new assignments come out every Friday at 8 PM. Work hard and you can rise from new hire to Supervisor, Section Manager and Department Head.\n\nThe \"Office BGM Election\" is on over the holidays. Vote for the songs sung by the characters of Clicker Company's departments (until January 8, 8 PM JST).",
-        "ko": "플레이하는 모두가 같은 하나의 회사의 사원이 되는 클리커 게임입니다.\n\n매일 20시가 월급날, 매주 금요일 20시에 인사 발령이 나옵니다. 열심히 일한 사람은 신입사원에서 계장, 과장, 부장으로 승진합니다.\n\n연말연시에는 「사내 BGM 총선거」를 개최 중. 컴퍼니 부서 캐릭터들의 노래에 투표할 수 있습니다(1월 8일 20시까지)."
+        "ja": "『クリッカーカンパニーオンライン』に、社員が株を売買できる株式市場ができます。最初に上場するのは、カンパニーの社長のみなさんの会社です。\n\n対象は、1月11日（月）朝の審査のあとに「プライム」にいる会社。最大35社で、超えたときはプライムに入った順です。まだの会社も、この審査で上がれば間に合います。\n\n取引が始まる日は、決まりしだいお知らせします。\n\n「社内BGM総選挙」も開催中です（1月8日20時まで）。",
+        "en": "\"Clicker Company Online\" is getting a stock market where employees can trade shares. The first companies listed will be yours, the presidents of Clicker Company.\n\nCompanies in the Prime market after the review on the morning of Monday, January 11 (JST) will be listed: up to 35, in the order they reached Prime. If you're not there yet, moving up in that review still counts.\n\nWe'll announce when trading starts once it's decided.\n\nThe \"Office BGM Election\" is also on (until January 8, 8 PM JST).",
+        "ko": "『클리커 컴퍼니 온라인』에 사원들이 주식을 사고팔 수 있는 주식시장이 생깁니다. 처음 상장되는 것은 컴퍼니 사장님들의 회사입니다.\n\n대상은 1월 11일(월) 아침 심사 후 「프라임」에 있는 회사. 최대 35개사이며, 넘을 경우 프라임에 오른 순서입니다. 아직인 회사도 이 심사에서 올라가면 됩니다.\n\n거래 시작일은 정해지는 대로 알려 드리겠습니다.\n\n「사내 BGM 총선거」도 개최 중입니다(1월 8일 20시까지)."
       },
       "linkTitle": {
         "ja": "入社する",
@@ -248,7 +273,32 @@
       }
     },
     {
-      "id": "online-2026-12-open",
+      "id": "online-2027-01-listing",
+      "daily": true,
+      "bundleIds": [
+        "com.gekisoba.clickercompany"
+      ],
+      "from": "2027-01-02",
+      "until": "2027-01-02",
+      "url": "https://gekisoba.com/apps/online/",
+      "title": {
+        "ja": "あなたの会社が『クリッカーカンパニーオンライン』に上場します",
+        "en": "Your company could be listed in \"Clicker Company Online\"",
+        "ko": "당신의 회사가 『클리커 컴퍼니 온라인』에 상장됩니다"
+      },
+      "message": {
+        "ja": "『クリッカーカンパニーオンライン』に、社員が株を売買できる株式市場ができます。最初に上場するのは、カンパニーの社長のみなさんの会社です。\n\n対象は、1月11日（月）朝の審査のあとに「プライム」にいる会社。最大35社で、超えたときはプライムに入った順です。まだの会社も、この審査で上がれば間に合います。\n\n取引が始まる日は、決まりしだいお知らせします。\n\n「社内BGM総選挙」も開催中です（1月8日20時まで）。",
+        "en": "\"Clicker Company Online\" is getting a stock market where employees can trade shares. The first companies listed will be yours, the presidents of Clicker Company.\n\nCompanies in the Prime market after the review on the morning of Monday, January 11 (JST) will be listed: up to 35, in the order they reached Prime. If you're not there yet, moving up in that review still counts.\n\nWe'll announce when trading starts once it's decided.\n\nThe \"Office BGM Election\" is also on (until January 8, 8 PM JST).",
+        "ko": "『클리커 컴퍼니 온라인』에 사원들이 주식을 사고팔 수 있는 주식시장이 생깁니다. 처음 상장되는 것은 컴퍼니 사장님들의 회사입니다.\n\n대상은 1월 11일(월) 아침 심사 후 「프라임」에 있는 회사. 최대 35개사이며, 넘을 경우 프라임에 오른 순서입니다. 아직인 회사도 이 심사에서 올라가면 됩니다.\n\n거래 시작일은 정해지는 대로 알려 드리겠습니다.\n\n「사내 BGM 총선거」도 개최 중입니다(1월 8일 20시까지)."
+      },
+      "linkTitle": {
+        "ja": "入社する",
+        "en": "Join",
+        "ko": "입사하기"
+      }
+    },
+    {
+      "id": "online-2027-01-listing",
       "daily": true,
       "bundleIds": [
         "com.blogspot.gekisoba.ClickerTest"
@@ -257,14 +307,14 @@
       "until": "2027-01-06",
       "url": "https://apps.apple.com/jp/app/id6843646047",
       "title": {
-        "ja": "『クリッカーカンパニーオンライン』社員募集中",
-        "en": "\"Clicker Company Online\" is hiring",
-        "ko": "『클리커 컴퍼니 온라인』 사원 모집 중"
+        "ja": "あなたの会社が『クリッカーカンパニーオンライン』に上場します",
+        "en": "Your company could be listed in \"Clicker Company Online\"",
+        "ko": "당신의 회사가 『클리커 컴퍼니 온라인』에 상장됩니다"
       },
       "message": {
-        "ja": "遊んでいる全員が、同じ1つの会社の社員になるクリッカーゲームです。\n\n毎日20時が給料日、毎週金曜の20時に辞令が出ます。よく働いた人は、新入社員から係長、課長、部長へと出世していきます。\n\n年末年始は「社内BGM総選挙」を開催中。カンパニーの部署のキャラクターたちの歌に、投票できます（1月8日20時まで）。",
-        "en": "A clicker game where everyone who plays works for the same single company.\n\nPayday is every day at 8 PM (JST), and new assignments come out every Friday at 8 PM. Work hard and you can rise from new hire to Supervisor, Section Manager and Department Head.\n\nThe \"Office BGM Election\" is on over the holidays. Vote for the songs sung by the characters of Clicker Company's departments (until January 8, 8 PM JST).",
-        "ko": "플레이하는 모두가 같은 하나의 회사의 사원이 되는 클리커 게임입니다.\n\n매일 20시가 월급날, 매주 금요일 20시에 인사 발령이 나옵니다. 열심히 일한 사람은 신입사원에서 계장, 과장, 부장으로 승진합니다.\n\n연말연시에는 「사내 BGM 총선거」를 개최 중. 컴퍼니 부서 캐릭터들의 노래에 투표할 수 있습니다(1월 8일 20시까지)."
+        "ja": "『クリッカーカンパニーオンライン』に、社員が株を売買できる株式市場ができます。最初に上場するのは、カンパニーの社長のみなさんの会社です。\n\n対象は、1月11日（月）朝の審査のあとに「プライム」にいる会社。最大35社で、超えたときはプライムに入った順です。まだの会社も、この審査で上がれば間に合います。\n\n取引が始まる日は、決まりしだいお知らせします。\n\n「社内BGM総選挙」も開催中です（1月8日20時まで）。",
+        "en": "\"Clicker Company Online\" is getting a stock market where employees can trade shares. The first companies listed will be yours, the presidents of Clicker Company.\n\nCompanies in the Prime market after the review on the morning of Monday, January 11 (JST) will be listed: up to 35, in the order they reached Prime. If you're not there yet, moving up in that review still counts.\n\nWe'll announce when trading starts once it's decided.\n\nThe \"Office BGM Election\" is also on (until January 8, 8 PM JST).",
+        "ko": "『클리커 컴퍼니 온라인』에 사원들이 주식을 사고팔 수 있는 주식시장이 생깁니다. 처음 상장되는 것은 컴퍼니 사장님들의 회사입니다.\n\n대상은 1월 11일(월) 아침 심사 후 「프라임」에 있는 회사. 최대 35개사이며, 넘을 경우 프라임에 오른 순서입니다. 아직인 회사도 이 심사에서 올라가면 됩니다.\n\n거래 시작일은 정해지는 대로 알려 드리겠습니다.\n\n「사내 BGM 총선거」도 개최 중입니다(1월 8일 20시까지)."
       },
       "linkTitle": {
         "ja": "入社する",
@@ -273,7 +323,32 @@
       }
     },
     {
-      "id": "online-2026-12-open",
+      "id": "online-2027-01-listing",
+      "daily": true,
+      "bundleIds": [
+        "com.gekisoba.clickercompany"
+      ],
+      "from": "2027-01-06",
+      "until": "2027-01-06",
+      "url": "https://gekisoba.com/apps/online/",
+      "title": {
+        "ja": "あなたの会社が『クリッカーカンパニーオンライン』に上場します",
+        "en": "Your company could be listed in \"Clicker Company Online\"",
+        "ko": "당신의 회사가 『클리커 컴퍼니 온라인』에 상장됩니다"
+      },
+      "message": {
+        "ja": "『クリッカーカンパニーオンライン』に、社員が株を売買できる株式市場ができます。最初に上場するのは、カンパニーの社長のみなさんの会社です。\n\n対象は、1月11日（月）朝の審査のあとに「プライム」にいる会社。最大35社で、超えたときはプライムに入った順です。まだの会社も、この審査で上がれば間に合います。\n\n取引が始まる日は、決まりしだいお知らせします。\n\n「社内BGM総選挙」も開催中です（1月8日20時まで）。",
+        "en": "\"Clicker Company Online\" is getting a stock market where employees can trade shares. The first companies listed will be yours, the presidents of Clicker Company.\n\nCompanies in the Prime market after the review on the morning of Monday, January 11 (JST) will be listed: up to 35, in the order they reached Prime. If you're not there yet, moving up in that review still counts.\n\nWe'll announce when trading starts once it's decided.\n\nThe \"Office BGM Election\" is also on (until January 8, 8 PM JST).",
+        "ko": "『클리커 컴퍼니 온라인』에 사원들이 주식을 사고팔 수 있는 주식시장이 생깁니다. 처음 상장되는 것은 컴퍼니 사장님들의 회사입니다.\n\n대상은 1월 11일(월) 아침 심사 후 「프라임」에 있는 회사. 최대 35개사이며, 넘을 경우 프라임에 오른 순서입니다. 아직인 회사도 이 심사에서 올라가면 됩니다.\n\n거래 시작일은 정해지는 대로 알려 드리겠습니다.\n\n「사내 BGM 총선거」도 개최 중입니다(1월 8일 20시까지)."
+      },
+      "linkTitle": {
+        "ja": "入社する",
+        "en": "Join",
+        "ko": "입사하기"
+      }
+    },
+    {
+      "id": "online-2027-01-listing",
       "daily": true,
       "bundleIds": [
         "com.blogspot.gekisoba.ClickerTest"
@@ -282,14 +357,39 @@
       "until": "2027-01-09",
       "url": "https://apps.apple.com/jp/app/id6843646047",
       "title": {
-        "ja": "『クリッカーカンパニーオンライン』社員募集中",
-        "en": "\"Clicker Company Online\" is hiring",
-        "ko": "『클리커 컴퍼니 온라인』 사원 모집 중"
+        "ja": "あなたの会社が『クリッカーカンパニーオンライン』に上場します",
+        "en": "Your company could be listed in \"Clicker Company Online\"",
+        "ko": "당신의 회사가 『클리커 컴퍼니 온라인』에 상장됩니다"
       },
       "message": {
-        "ja": "遊んでいる全員が、同じ1つの会社の社員になるクリッカーゲームです。\n\n毎日20時が給料日、毎週金曜の20時に辞令が出ます。よく働いた人は、新入社員から係長、課長、部長へと出世していきます。",
-        "en": "A clicker game where everyone who plays works for the same single company.\n\nPayday is every day at 8 PM (JST), and new assignments come out every Friday at 8 PM. Work hard and you can rise from new hire to Supervisor, Section Manager and Department Head.",
-        "ko": "플레이하는 모두가 같은 하나의 회사의 사원이 되는 클리커 게임입니다.\n\n매일 20시가 월급날, 매주 금요일 20시에 인사 발령이 나옵니다. 열심히 일한 사람은 신입사원에서 계장, 과장, 부장으로 승진합니다."
+        "ja": "『クリッカーカンパニーオンライン』に、社員が株を売買できる株式市場ができます。最初に上場するのは、カンパニーの社長のみなさんの会社です。\n\n対象は、1月11日（月）朝の審査のあとに「プライム」にいる会社。最大35社で、超えたときはプライムに入った順です。まだの会社も、この審査で上がれば間に合います。\n\n取引が始まる日は、決まりしだいお知らせします。",
+        "en": "\"Clicker Company Online\" is getting a stock market where employees can trade shares. The first companies listed will be yours, the presidents of Clicker Company.\n\nCompanies in the Prime market after the review on the morning of Monday, January 11 (JST) will be listed: up to 35, in the order they reached Prime. If you're not there yet, moving up in that review still counts.\n\nWe'll announce when trading starts once it's decided.",
+        "ko": "『클리커 컴퍼니 온라인』에 사원들이 주식을 사고팔 수 있는 주식시장이 생깁니다. 처음 상장되는 것은 컴퍼니 사장님들의 회사입니다.\n\n대상은 1월 11일(월) 아침 심사 후 「프라임」에 있는 회사. 최대 35개사이며, 넘을 경우 프라임에 오른 순서입니다. 아직인 회사도 이 심사에서 올라가면 됩니다.\n\n거래 시작일은 정해지는 대로 알려 드리겠습니다."
+      },
+      "linkTitle": {
+        "ja": "入社する",
+        "en": "Join",
+        "ko": "입사하기"
+      }
+    },
+    {
+      "id": "online-2027-01-listing",
+      "daily": true,
+      "bundleIds": [
+        "com.gekisoba.clickercompany"
+      ],
+      "from": "2027-01-09",
+      "until": "2027-01-09",
+      "url": "https://gekisoba.com/apps/online/",
+      "title": {
+        "ja": "あなたの会社が『クリッカーカンパニーオンライン』に上場します",
+        "en": "Your company could be listed in \"Clicker Company Online\"",
+        "ko": "당신의 회사가 『클리커 컴퍼니 온라인』에 상장됩니다"
+      },
+      "message": {
+        "ja": "『クリッカーカンパニーオンライン』に、社員が株を売買できる株式市場ができます。最初に上場するのは、カンパニーの社長のみなさんの会社です。\n\n対象は、1月11日（月）朝の審査のあとに「プライム」にいる会社。最大35社で、超えたときはプライムに入った順です。まだの会社も、この審査で上がれば間に合います。\n\n取引が始まる日は、決まりしだいお知らせします。",
+        "en": "\"Clicker Company Online\" is getting a stock market where employees can trade shares. The first companies listed will be yours, the presidents of Clicker Company.\n\nCompanies in the Prime market after the review on the morning of Monday, January 11 (JST) will be listed: up to 35, in the order they reached Prime. If you're not there yet, moving up in that review still counts.\n\nWe'll announce when trading starts once it's decided.",
+        "ko": "『클리커 컴퍼니 온라인』에 사원들이 주식을 사고팔 수 있는 주식시장이 생깁니다. 처음 상장되는 것은 컴퍼니 사장님들의 회사입니다.\n\n대상은 1월 11일(월) 아침 심사 후 「프라임」에 있는 회사. 최대 35개사이며, 넘을 경우 프라임에 오른 순서입니다. 아직인 회사도 이 심사에서 올라가면 됩니다.\n\n거래 시작일은 정해지는 대로 알려 드리겠습니다."
       },
       "linkTitle": {
         "ja": "入社する",
